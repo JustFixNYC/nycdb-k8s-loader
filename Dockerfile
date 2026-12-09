@@ -35,7 +35,7 @@ COPY requirements.txt /
 RUN pip install -r requirements.txt
 
 ARG NYCDB_REPO=https://github.com/nycdb/nycdb
-ARG NYCDB_REV=205cf0cf76ed473bde4c110d831b7c36f66526a2
+ARG NYCDB_REV=e8046fefaacfb30d0624c73dc640248e0b63ae5e
 # We need to retrieve the source directly from the repository
 # because we need access to the test data, which isn't part of
 # the pypi distribution.
